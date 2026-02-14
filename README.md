@@ -59,5 +59,5 @@ This is a **Regression Problem**.
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/student-score-prediction.git
+git clone https://github.com/Sai2507/student-score-prediction.git
 cd student-score-prediction
